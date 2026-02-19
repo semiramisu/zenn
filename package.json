@@ -1,0 +1,24 @@
+{
+  "name": "zenn",
+  "version": "1.0.0",
+  "description": "Repository for managing Zenn articles and books.",
+  "scripts": {
+    "new:article": "zenn new:article",
+    "new:book": "zenn new:book",
+    "preview": "zenn preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/semiramisu/zenn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/semiramisu/zenn/issues"
+  },
+  "homepage": "https://github.com/semiramisu/zenn#readme",
+  "devDependencies": {
+    "zenn-cli": "^0.4.5"
+  }
+}
